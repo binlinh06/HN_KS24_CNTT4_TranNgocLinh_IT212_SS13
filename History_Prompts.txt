@@ -1,0 +1,382 @@
+Prompt 1
+
+Bạn là một Senior Business Analyst.
+
+Hãy giúp tôi phân tích nghiệp vụ cho hệ thống Hotel Management.
+
+Yêu cầu:
+- Mô tả mục tiêu hệ thống
+- Xác định phạm vi
+- Liệt kê Actors
+- Liệt kê các Module chính
+- Các chức năng của từng module
+- Không viết SRS.
+========================================================================================================================
+
+Prompt 2
+
+Hãy mở rộng phần nghiệp vụ vừa tạo.
+
+Bổ sung:
+- Business Rules
+- Các trường hợp ngoại lệ
+- Quy trình đặt phòng
+- Quy trình check-in
+- Quy trình check-out
+- Quy trình thanh toán.
+========================================================================================================================
+
+Prompt 3
+
+Từ các Actor trên hãy viết User Stories theo chuẩn:
+
+As a...
+I want...
+So that...
+
+Mỗi Actor tối thiểu 10 User Stories.
+========================================================================================================================
+
+Prompt 4
+
+Sinh Functional Requirements.
+
+Mỗi chức năng gồm:
+
+FR-ID
+
+Tên chức năng
+
+Mô tả
+
+Input
+
+Output
+
+Business Rules
+
+Exception
+
+Priority
+========================================================================================================================
+
+Prompt 5
+
+Sinh Non Functional Requirements.
+
+Bao gồm:
+
+Performance
+
+Security
+
+Availability
+
+Scalability
+
+Logging
+
+Backup
+
+Audit
+
+Authentication
+
+Authorization
+========================================================================================================================
+
+Prompt 6
+
+Từ tài liệu trên hãy sinh:
+
+- Danh sách Use Case
+
+- Use Case Diagram bằng Mermaid.
+
+Không render hình.
+
+Chỉ sinh code Mermaid.
+========================================================================================================================
+
+Đây là phần rất quan trọng để thể hiện bạn biết điều hướng AI.
+
+Prompt 7
+
+Sơ đồ Use Case đang thiếu.
+
+Hãy bổ sung:
+
+Manager
+
+Receptionist
+
+Customer
+
+Payment Gateway
+
+Các quan hệ include và extend nếu cần.
+========================================================================================================================
+
+Prompt 8
+
+Thiết kế Database.
+
+Yêu cầu:
+
+Chuẩn hóa đến 3NF.
+
+Sinh:
+
+Danh sách bảng
+
+Các cột
+
+Primary Key
+
+Foreign Key
+
+Datatype
+
+Relationship
+
+Sau đó sinh ERD bằng Mermaid.
+========================================================================================================================
+
+Prompt 9
+
+ERD đang thiếu.
+
+Hãy thêm:
+
+Booking Status
+
+Payment Status
+
+Room Status
+
+CreatedAt
+
+UpdatedAt
+
+Soft Delete
+
+Audit Fields
+========================================================================================================================
+
+Prompt 10
+
+Sinh Sequence Diagram bằng Mermaid cho:
+
+Đặt phòng
+
+Check-in
+
+Thanh toán
+
+Check-out
+========================================================================================================================
+
+Prompt 11
+
+Sinh Activity Diagram bằng Mermaid cho quy trình đặt phòng.
+========================================================================================================================
+Prompt 12
+
+Thiết kế RESTful API.
+
+Bao gồm:
+
+Method
+
+URL
+
+Request
+
+Response
+
+Status Code
+
+Validation
+
+Authentication
+
+Ví dụ JSON.
+========================================================================================================================
+
+Prompt 13
+
+Sinh project Spring Boot 3.
+
+Sử dụng:
+
+Java 21
+
+Spring Web
+
+Spring Data JPA
+
+Validation
+
+MySQL
+
+Lombok
+
+JWT
+
+Thiết kế theo:
+
+Controller
+
+Service
+
+Repository
+
+Entity
+
+DTO
+
+Mapper
+
+Exception Handler
+
+Response Wrapper.
+========================================================================================================================
+
+Prompt 14
+
+Sinh toàn bộ Entity theo ERD.
+
+Sử dụng JPA Annotation.
+
+Quan hệ OneToMany
+
+ManyToOne
+
+ManyToMany.
+
+Không sinh Controller.
+========================================================================================================================
+
+Prompt 15
+
+Sinh Repository cho toàn bộ Entity.
+========================================================================================================================
+
+Prompt 16
+
+Sinh Service Interface và ServiceImpl.
+
+Đầy đủ CRUD.
+
+Validation.
+========================================================================================================================
+
+Prompt 17
+
+Sinh REST Controller.
+
+Chuẩn RESTful.
+
+Có Swagger Annotation.
+========================================================================================================================Bước 18. Exception
+
+Prompt 18
+
+Sinh Global Exception Handler.
+
+Bao gồm:
+
+Business Exception
+
+Validation Exception
+
+Not Found Exception
+
+Unauthorized Exception.
+========================================================================================================================
+
+Prompt 19
+
+Sinh Test Case.
+
+Theo format:
+
+Test ID
+
+Module
+
+Scenario
+
+Input
+
+Expected Result
+
+Priority.
+========================================================================================================================
+
+Prompt 20
+
+Sinh Unit Test bằng JUnit5 và Mockito.
+
+Coverage trên 80%.
+========================================================================================================================
+Cấu trúc SRS
+1. Introduction
+
+2. Overall Description
+
+3. Actors
+
+4. User Stories
+
+5. Business Rules
+
+6. Functional Requirements
+
+7. Non Functional Requirements
+
+8. Database Design
+
+9. Use Case
+
+10. Activity Diagram
+
+11. Sequence Diagram
+
+12. ERD
+
+13. API Design
+
+14. Security
+
+15. Deployment
+
+16. Test Cases
+
+========================================================================================================================
+Cấu trúc Source Code
+hotel-management/
+
+controller/
+
+service/
+
+service/impl/
+
+repository/
+
+entity/
+
+dto/
+
+mapper/
+
+config/
+
+security/
+
+exception/
+
+util/
+
+test/
